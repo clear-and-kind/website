@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /guide/
 Disallow: /danke.html
+Disallow: /media/
