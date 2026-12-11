@@ -2,3 +2,5 @@ User-agent: *
 Disallow: /guide/
 Disallow: /danke.html
 Disallow: /media/
+
+Sitemap: https://clearandkind.eu/sitemap.xml
